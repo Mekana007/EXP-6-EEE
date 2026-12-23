@@ -57,13 +57,13 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ### A. Positive displacement of core
 
-![Positive Displacement](positive_displacement.webp)
+![Positive Displacement](ldtvpos.webp)
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-![Negative Displacement](negative_displacement.webp)
+![Negative Displacement](ldtvneg.webp)
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
