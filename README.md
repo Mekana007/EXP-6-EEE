@@ -47,11 +47,10 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
-
-<!-- ![LVDT Circuit Diagram](lvdt_diagram.jpeg) -->
+![LVDT Circuit Diagram](circuitdiagram.jpeg)
 
 **Figure 1:** LVDT – construction and circuit diagram
+
 
 ## SIMULATION USING VIRTUAL LAB
 
@@ -79,15 +78,18 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ### A. Positive displacement of core
 
-*[ Insert positive displacement observation table here ]*
+![Positive displacement tabulation](postab.jpeg)
 
-<!-- ![Positive Displacement Tabulation](positive_tabulation.jpeg) -->
+**Table 1:** Positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Insert negative displacement observation table here ]*
+![Negative displacement tabulation](negtab.jpeg)
 
-<!-- ![Negative Displacement Tabulation](negative_tabulation.jpeg) -->
+**Table 2:** Negative displacement of core
+
+*The output voltages are calculated using the LVDT formula.*
+
 
 ## FORMULA
 
