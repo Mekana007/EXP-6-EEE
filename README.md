@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Mekana A | **Reg. No.:** | 26019644 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 21/12/2026| **Batch / Section:** | ODD JR 26-27 |
 
 ---
 
@@ -12,8 +12,8 @@ To measure the output voltage with respect to the displacement of the core of an
 
 ## APPARATUS REQUIRED
 
-| S. No. | Apparatus | Quantity |
-|:---:|:---:|:---:|
+| **S. No.** | **Apparatus** | **Quantity** |
+|---|---|---|
 | 1 | LVDT kit | 1 |
 | 2 | Multimeter | 1 |
 | 3 | Virtual Lab – LVDT experiment | 1 |
@@ -49,57 +49,45 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 *[ Insert the LVDT construction / circuit diagram here ]*
 
+<!-- ![LVDT Circuit Diagram](lvdt_diagram.jpeg) -->
+
 **Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
 
-Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
-
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+![Positive Displacement](positive_displacement.webp)
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+![Negative Displacement](negative_displacement.webp)
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 10 V**
+
+**Frequency f = 5000 Hz**
+
+**Theoretical null voltage = 0 V**
+
+**Note:** The numerical output voltages are calculated using the formula provided by the Virtual Lab simulator. The actual residual voltage at the null position has not been independently measured.
 
 ### A. Positive displacement of core
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+*[ Insert positive displacement observation table here ]*
+
+<!-- ![Positive Displacement Tabulation](positive_tabulation.jpeg) -->
 
 ### B. Negative displacement of core
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+*[ Insert negative displacement observation table here ]*
+
+<!-- ![Negative Displacement Tabulation](negative_tabulation.jpeg) -->
 
 ## FORMULA
 
@@ -107,14 +95,38 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
+## CALCULATION
+
+Considering the approximately linear region near the null position:
+
+Initial displacement, x1 = 0 mm
+
+Final displacement, x2 = 1 mm
+
+Initial calculated output voltage, V1 = 0 V
+
+Final calculated output voltage, V2 = 0.0379 V
+
+Sensitivity,
+
+S = ΔVo / Δx
+
+S = (0.0379 − 0) / (1 − 0)
+
+S = 0.0379 V/mm
+
+**Sensitivity = 37.9 mV/mm**
+
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+![LVDT Characteristics](lvdt_graph.png)
 
 **Figure 4:** LVDT characteristics
 
 ## RESULT
 
-Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
+Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position. displacement and output voltage was obtained using the simulator formula.
+
+The calculated sensitivity of the LVDT near the null position is approximately **37.9 mV/mm**.
